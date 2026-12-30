@@ -1,0 +1,79 @@
+/* ==========================================================================
+   Reusable CSS3 Keyframe Animations
+   ========================================================================== */
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scanSweep {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes borderGlowShift {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes orbDriftViolet {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-34px, 28px, 0) scale(1.06);
+  }
+}
+
+@keyframes orbDriftCyan {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(38px, -24px, 0) scale(1.05);
+  }
+}
+
+@keyframes gridDrift {
+  0% {
+    transform: perspective(620px) rotateX(62deg) translateY(0);
+  }
+  100% {
+    transform: perspective(620px) rotateX(62deg) translateY(56px);
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-130%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(230%) skewX(-18deg);
+  }
+}

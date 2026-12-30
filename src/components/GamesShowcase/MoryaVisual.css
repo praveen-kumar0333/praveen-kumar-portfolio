@@ -1,0 +1,189 @@
+/* ==========================================================================
+   Morya Visual Emblem & Stages Preview Styles
+   ========================================================================== */
+
+.morya-visual {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 18%, rgba(251, 191, 36, 0.18), transparent 46%),
+    radial-gradient(circle at 82% 78%, rgba(155, 92, 255, 0.22), transparent 52%),
+    radial-gradient(circle at 50% 50%, rgba(34, 211, 238, 0.08), transparent 60%),
+    #090a12;
+}
+
+.morya-visual--compact {
+  padding: 0.35rem;
+}
+
+.morya-visual__glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 48%, rgba(251, 191, 36, 0.14), transparent 58%);
+}
+
+.morya-mandala {
+  position: absolute;
+  width: min(410px, 92%);
+  height: auto;
+  pointer-events: none;
+  opacity: 0.88;
+  transition: transform 900ms var(--ease-out-expo), opacity var(--transition-med);
+}
+
+.game-card:hover .morya-mandala {
+  transform: rotate(10deg) scale(1.04);
+  opacity: 1;
+}
+
+.morya-visual--compact .morya-mandala {
+  position: relative;
+  width: 80%;
+  height: 80%;
+}
+
+.morya-emblem__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.45rem;
+  max-width: 34ch;
+}
+
+.morya-emblem__team {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: #fcd34d;
+}
+
+.morya-emblem__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4.4vw, 3.85rem);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  background: linear-gradient(135deg, #fde68a 0%, #f59e0b 45%, #c4b5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 24px rgba(245, 158, 11, 0.25));
+}
+
+.morya-emblem__subtitle {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.5vw, 1.24rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.05em;
+}
+
+.morya-emblem__tagline {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-top: 0.35rem;
+  font-style: italic;
+}
+
+.morya-emblem__note {
+  margin-top: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+/* Stages View inside Modal */
+.morya-visual--stages {
+  align-items: stretch;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.morya-stages__header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.morya-stages__kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #fcd34d;
+}
+
+.morya-stages__title {
+  font-size: clamp(1.25rem, 2vw, 1.7rem);
+  font-weight: 700;
+}
+
+.morya-stages__grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.morya-stage-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.95rem 1.05rem;
+  border-radius: var(--radius-md);
+  background: rgba(17, 20, 33, 0.82);
+  border: 1px solid rgba(251, 191, 36, 0.25);
+}
+
+.morya-stage-tile__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fcd34d;
+  margin-bottom: 0.2rem;
+}
+
+.morya-stage-tile__num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent-cyan);
+}
+
+.morya-stage-tile__name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.morya-stage-tile__detail {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.morya-stages__footnote {
+  position: relative;
+  z-index: 2;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+@media (max-width: 600px) {
+  .morya-stages__grid {
+    grid-template-columns: 1fr;
+  }
+}

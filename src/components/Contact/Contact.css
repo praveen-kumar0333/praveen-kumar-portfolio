@@ -1,0 +1,94 @@
+/* ==========================================================================
+   Contact Section Styles
+   ========================================================================== */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1.85rem;
+  border-radius: var(--radius-xl);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition:
+    transform var(--transition-med),
+    border-color var(--transition-med),
+    box-shadow var(--transition-med);
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+}
+
+.contact-card--cyan:hover {
+  border-color: var(--border-cyan);
+  box-shadow: var(--shadow-card), var(--glow-cyan);
+}
+
+.contact-card--violet:hover {
+  border-color: var(--border-violet);
+  box-shadow: var(--shadow-card), var(--glow-violet);
+}
+
+.contact-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--accent-cyan-soft);
+  color: var(--accent-cyan);
+  border: 1px solid rgba(34, 211, 238, 0.28);
+}
+
+.contact-card--violet .contact-card__icon {
+  background: var(--accent-violet-soft);
+  color: var(--accent-violet);
+  border-color: rgba(155, 92, 255, 0.3);
+}
+
+.contact-card__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.contact-card__value {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+  word-break: break-word;
+}
+
+.contact-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: auto;
+  padding-top: 0.65rem;
+  width: 100%;
+}
+
+@media (max-width: 960px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-card {
+    padding: 1.4rem;
+  }
+
+  .contact-card__actions .btn {
+    flex: 1 1 auto;
+  }
+}

@@ -1,0 +1,94 @@
+/* ==========================================================================
+   Design Tokens — Praveen Kumar Portfolio (Pure CSS3)
+   ========================================================================== */
+
+:root {
+  /* Core Neutral Canvas (60%) */
+  --bg-canvas: #06070c;
+  --bg-elevated: #0c0e17;
+  --bg-surface: #111421;
+  --bg-surface-hover: #161a2b;
+  --bg-glass: rgba(10, 12, 20, 0.78);
+  --bg-modal-backdrop: rgba(4, 5, 10, 0.86);
+
+  /* Structural Borders & Dividers (30%) */
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --border-violet: rgba(155, 92, 255, 0.42);
+  --border-cyan: rgba(34, 211, 238, 0.42);
+
+  /* High-Intent Accents (10%) */
+  --accent-violet: #9b5cff;
+  --accent-violet-soft: rgba(155, 92, 255, 0.14);
+  --accent-cyan: #22d3ee;
+  --accent-cyan-soft: rgba(34, 211, 238, 0.12);
+  --accent-gradient: linear-gradient(135deg, #22d3ee 0%, #9b5cff 100%);
+  --accent-gradient-hover: linear-gradient(135deg, #67e8f9 0%, #b388ff 100%);
+
+  /* Typography Ink */
+  --text-primary: #f4f6fb;
+  --text-secondary: #b6c0d4;
+  --text-muted: #7f8ca3;
+  --text-inverse: #06070c;
+
+  /* Typography Families */
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type Scale */
+  --fs-hero: clamp(2.6rem, 5.2vw, 4.6rem);
+  --fs-section: clamp(1.9rem, 3.2vw, 2.9rem);
+  --fs-title: clamp(1.25rem, 1.8vw, 1.65rem);
+  --fs-lead: clamp(1.02rem, 1.3vw, 1.18rem);
+  --fs-body: 0.98rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.78rem;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --nav-height: 76px;
+  --section-pad-y: clamp(4.5rem, 8vw, 7.5rem);
+  --container-pad-x: clamp(1.25rem, 4vw, 2.5rem);
+
+  /* Border Radii */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows & Subtle Glows */
+  --shadow-card: 0 20px 48px rgba(0, 0, 0, 0.48);
+  --shadow-card-hover: 0 28px 64px rgba(0, 0, 0, 0.6);
+  --shadow-modal: 0 32px 90px rgba(0, 0, 0, 0.78);
+  --glow-cyan: 0 0 30px rgba(34, 211, 238, 0.24);
+  --glow-violet: 0 0 34px rgba(155, 92, 255, 0.26);
+  --glow-dual: 0 0 40px rgba(34, 211, 238, 0.18), 0 0 60px rgba(155, 92, 255, 0.2);
+
+  /* Badge & Chip Surfaces */
+  --badge-bg: rgba(148, 163, 184, 0.08);
+  --badge-border: rgba(148, 163, 184, 0.18);
+  --badge-cyan-bg: rgba(34, 211, 238, 0.09);
+  --badge-cyan-border: rgba(34, 211, 238, 0.26);
+  --badge-violet-bg: rgba(155, 92, 255, 0.1);
+  --badge-violet-border: rgba(155, 92, 255, 0.28);
+
+  /* Focus Ring */
+  --focus-ring: 0 0 0 3px rgba(34, 211, 238, 0.35);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 160ms var(--ease-out-expo);
+  --transition-med: 280ms var(--ease-out-expo);
+  --transition-slow: 520ms var(--ease-out-expo);
+
+  /* Layering */
+  --z-base: 1;
+  --z-nav: 50;
+  --z-backtop: 60;
+  --z-skip: 90;
+  --z-modal: 100;
+  --z-toast: 120;
+}

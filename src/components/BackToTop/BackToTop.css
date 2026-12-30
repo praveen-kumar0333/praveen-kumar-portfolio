@@ -1,0 +1,32 @@
+/* ==========================================================================
+   Back To Top Button Styles
+   ========================================================================== */
+
+.back-to-top {
+  position: fixed;
+  right: clamp(1rem, 3vw, 2rem);
+  bottom: clamp(1rem, 3vw, 2rem);
+  z-index: var(--z-backtop);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(17, 20, 33, 0.92);
+  color: var(--accent-cyan);
+  border: 1px solid var(--border-cyan);
+  box-shadow: var(--shadow-card), var(--glow-cyan);
+  backdrop-filter: blur(8px);
+  transition:
+    transform var(--transition-fast),
+    background-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.back-to-top:hover {
+  transform: translateY(-3px);
+  background: var(--accent-gradient);
+  color: var(--text-inverse);
+  box-shadow: var(--shadow-card), var(--glow-dual);
+}
